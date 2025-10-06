@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "pass@gmail.com",
+      "password": "$2a$10$NHB7m93S6QbOgKLzxZSpReddRmYY0rHuAZ5Rblives0HNoAWPAehC",
+      "id": 1,
+      "firstName": "raja",
+      "lastName": "muli",
+      "username": "rajamuli",
+      "mobile": "08888888888",
+      "gender": "male",
+      "degree": "mtech"
+    }
+  ],
+  "notes": []
+}
